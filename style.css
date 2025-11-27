@@ -1,0 +1,11 @@
+div{
+    height: 250px;
+    background-color: aliceblue;
+    display: block;
+    justify-content: center;
+    align-items: center;
+}
+b{
+    font-size: 50px;
+    margin-right: auto;
+}
